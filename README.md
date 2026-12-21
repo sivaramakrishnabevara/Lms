@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # LMS v3 — React Frontend
 
 A **React + Vite** single-page application for the multi-school **LMS v3 Learning Management & Timetable System**, backed by the JWT-protected PHP API under `/lms_v3`.
@@ -143,3 +144,6 @@ All endpoints except `api/auth/login.php` receive `Authorization: Bearer <token>
 
 - **API requests fail in development**: Ensure your local PHP server is running on `http://localhost` and serving `/lms_v3`.
 - **Redirected back to Sign In on reload**: The stored JWT in `localStorage.lms_auth` failed `api/auth/verify_token.php` or returned `401`. Sign in again to obtain a fresh token.
+=======
+# Lms
+>>>>>>> cc364e3f81d6fb91fb463bb4fc5d6a6ad37541e8
