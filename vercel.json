@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/lms_v3/:path*",
+      "destination": "https://lms.childinfo.in/lms_v3/:path*"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
